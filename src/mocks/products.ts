@@ -1,0 +1,512 @@
+export const mockProducts = [
+  // ─── 原有数码/运动商品 ───────────────────────────────────────────
+  {
+    id: '1',
+    name: '智能手表 Pro 多功能运动健康监测',
+    price: 1299,
+    originalPrice: 1599,
+    image: '/api/static/images/product1.jpg',
+    category: '数码',
+    sales: 2341,
+    rating: 4.8,
+    shopId: 'shop_default',
+    shopName: '数码精品店',
+    shopAvatar: '/api/static/images/shopdefault.jpg'
+  },
+  {
+    id: '2',
+    name: '无线蓝牙耳机 降噪版 长续航',
+    price: 399,
+    originalPrice: 599,
+    image: '/api/static/images/product2.jpg',
+    category: '数码',
+    sales: 5678,
+    rating: 4.9,
+    shopId: 'shop_default',
+    shopName: '数码精品店',
+    shopAvatar: '/api/static/images/shopdefault.jpg'
+  },
+  {
+    id: '3',
+    name: '运动跑鞋 透气减震 专业竞速',
+    price: 599,
+    originalPrice: 899,
+    image: '/api/static/images/product3.jpg',
+    category: '运动',
+    sales: 3456,
+    rating: 4.7,
+    shopId: 'shop_nike',
+    shopName: 'Nike官方旗舰店',
+    shopAvatar: '/api/static/images/nikeavatar.jpg'
+  },
+  {
+    id: '4',
+    name: '时尚双肩包 大容量 商务休闲',
+    price: 299,
+    originalPrice: 499,
+    image: '/api/static/images/product4.jpg',
+    category: '箱包',
+    sales: 1890,
+    rating: 4.6,
+    shopId: 'shop_default',
+    shopName: '数码精品店',
+    shopAvatar: '/api/static/images/shopdefault.jpg'
+  },
+  {
+    id: '5',
+    name: '保温杯 316不锈钢 24小时保温',
+    price: 159,
+    originalPrice: 259,
+    image: '/api/static/images/product5.jpg',
+    category: '生活',
+    sales: 4567,
+    rating: 4.8,
+    shopId: 'shop_default',
+    shopName: '数码精品店',
+    shopAvatar: '/api/static/images/shopdefault.jpg'
+  },
+  {
+    id: '6',
+    name: '瑜伽垫 加厚防滑 环保材质',
+    price: 199,
+    originalPrice: 299,
+    image: '/api/static/images/product6.jpg',
+    category: '运动',
+    sales: 2789,
+    rating: 4.7,
+    shopId: 'shop_adidas',
+    shopName: 'Adidas官方旗舰店',
+    shopAvatar: '/api/static/images/adidasavatar.jpg'
+  },
+  {
+    id: '7',
+    name: '机械键盘 青轴 RGB背光',
+    price: 499,
+    originalPrice: 699,
+    image: '/api/static/images/product7.jpg',
+    category: '数码',
+    sales: 1567,
+    rating: 4.6,
+    shopId: 'shop_default',
+    shopName: '数码精品店',
+    shopAvatar: '/api/static/images/shopdefault.jpg'
+  },
+  {
+    id: '8',
+    name: '健身哑铃套装 可调节重量',
+    price: 399,
+    originalPrice: 599,
+    image: '/api/static/images/product8.jpg',
+    category: '运动',
+    sales: 2234,
+    rating: 4.8,
+    shopId: 'shop_nike',
+    shopName: 'Nike官方旗舰店',
+    shopAvatar: '/api/static/images/nikeavatar.jpg'
+  },
+
+  // ─── 美妆品类 ────────────────────────────────────────────────────
+  {
+    id: 'beauty_01',
+    name: '兰蔻小黑瓶精华液 30ml 修护紧致',
+    price: 890,
+    originalPrice: 1050,
+    image: '/api/static/images/beauty01.jpg',
+    category: '美妆',
+    sales: 8923,
+    rating: 4.9,
+    shopId: 'shop_beauty',
+    shopName: '美妆精品馆',
+    shopAvatar: '/api/static/images/beautyavatar.jpg'
+  },
+  {
+    id: 'beauty_02',
+    name: 'SK-II 神仙水 230ml 补水提亮',
+    price: 1080,
+    originalPrice: 1290,
+    image: '/api/static/images/beauty02.jpg',
+    category: '美妆',
+    sales: 12456,
+    rating: 4.9,
+    shopId: 'shop_beauty',
+    shopName: '美妆精品馆',
+    shopAvatar: '/api/static/images/beautyavatar.jpg'
+  },
+  {
+    id: 'beauty_03',
+    name: 'YSL圣罗兰 方管口红 哑光 #21',
+    price: 380,
+    originalPrice: 420,
+    image: '/api/static/images/beauty03.jpg',
+    category: '美妆',
+    sales: 15678,
+    rating: 4.8,
+    shopId: 'shop_beauty',
+    shopName: '美妆精品馆',
+    shopAvatar: '/api/static/images/beautyavatar.jpg'
+  },
+  {
+    id: 'beauty_04',
+    name: '雅诗兰黛 小棕瓶眼霜 15ml 淡纹紧致',
+    price: 560,
+    originalPrice: 680,
+    image: '/api/static/images/beauty04.jpg',
+    category: '美妆',
+    sales: 7234,
+    rating: 4.8,
+    shopId: 'shop_beauty',
+    shopName: '美妆精品馆',
+    shopAvatar: '/api/static/images/beautyavatar.jpg'
+  },
+  {
+    id: 'beauty_05',
+    name: 'Dior迪奥 花漾香水 50ml 清新花香',
+    price: 680,
+    originalPrice: 780,
+    image: '/api/static/images/beauty05.jpg',
+    category: '美妆',
+    sales: 9876,
+    rating: 4.9,
+    shopId: 'shop_beauty',
+    shopName: '美妆精品馆',
+    shopAvatar: '/api/static/images/beautyavatar.jpg'
+  },
+
+  // ─── 食品品类 ────────────────────────────────────────────────────
+  {
+    id: 'food_01',
+    name: '每日坚果混合装 30包 原味无添加',
+    price: 89,
+    originalPrice: 129,
+    image: '/api/static/images/food01.jpg',
+    category: '食品',
+    sales: 23456,
+    rating: 4.8,
+    shopId: 'shop_food',
+    shopName: '优选食品旗舰店',
+    shopAvatar: '/api/static/images/foodavatar.jpg'
+  },
+  {
+    id: 'food_02',
+    name: '进口黑巧克力礼盒 72%可可 比利时',
+    price: 168,
+    originalPrice: 228,
+    image: '/api/static/images/food02.jpg',
+    category: '食品',
+    sales: 8765,
+    rating: 4.7,
+    shopId: 'shop_food',
+    shopName: '优选食品旗舰店',
+    shopAvatar: '/api/static/images/foodavatar.jpg'
+  },
+  {
+    id: 'food_03',
+    name: '有机燕麦片 1kg 即食无糖 营养早餐',
+    price: 59,
+    originalPrice: 89,
+    image: '/api/static/images/food03.jpg',
+    category: '食品',
+    sales: 18234,
+    rating: 4.8,
+    shopId: 'shop_food',
+    shopName: '优选食品旗舰店',
+    shopAvatar: '/api/static/images/foodavatar.jpg'
+  },
+  {
+    id: 'food_04',
+    name: '日本进口抹茶粉 100g 宇治抹茶',
+    price: 128,
+    originalPrice: 168,
+    image: '/api/static/images/food04.jpg',
+    category: '食品',
+    sales: 6543,
+    rating: 4.9,
+    shopId: 'shop_food',
+    shopName: '优选食品旗舰店',
+    shopAvatar: '/api/static/images/foodavatar.jpg'
+  },
+  {
+    id: 'food_05',
+    name: '胶原蛋白肽饮品 10瓶装 美白养颜',
+    price: 198,
+    originalPrice: 268,
+    image: '/api/static/images/food05.jpg',
+    category: '食品',
+    sales: 11234,
+    rating: 4.7,
+    shopId: 'shop_food',
+    shopName: '优选食品旗舰店',
+    shopAvatar: '/api/static/images/foodavatar.jpg'
+  },
+
+  // ─── 家电品类 ────────────────────────────────────────────────────
+  {
+    id: 'appliance_01',
+    name: '飞利浦空气净化器 AC2939 除甲醛PM2.5',
+    price: 1299,
+    originalPrice: 1699,
+    image: '/api/static/images/appliance01.jpg',
+    category: '家电',
+    sales: 5678,
+    rating: 4.8,
+    shopId: 'shop_appliance',
+    shopName: '家电优选旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Home%20appliance%20store%20logo%20icon%2C%20modern%20blue%20and%20silver%20circular%20design%2C%20minimalist%20tech%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20reliable%20home%20brand%20feel&width=60&height=60&seq=applianceavatar&orientation=squarish'
+  },
+  {
+    id: 'appliance_02',
+    name: '石头扫地机器人 G20 Pro 激光导航自动集尘',
+    price: 2799,
+    originalPrice: 3299,
+    image: '/api/static/images/appliance02.jpg',
+    category: '家电',
+    sales: 7890,
+    rating: 4.9,
+    shopId: 'shop_appliance',
+    shopName: '家电优选旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Home%20appliance%20store%20logo%20icon%2C%20modern%20blue%20and%20silver%20circular%20design%2C%20minimalist%20tech%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20reliable%20home%20brand%20feel&width=60&height=60&seq=applianceavatar&orientation=squarish'
+  },
+  {
+    id: 'appliance_03',
+    name: 'Nespresso胶囊咖啡机 Vertuo 意式浓缩',
+    price: 1199,
+    originalPrice: 1499,
+    image: '/api/static/images/appliance03.jpg',
+    category: '家电',
+    sales: 9234,
+    rating: 4.8,
+    shopId: 'shop_appliance',
+    shopName: '家电优选旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Home%20appliance%20store%20logo%20icon%2C%20modern%20blue%20and%20silver%20circular%20design%2C%20minimalist%20tech%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20reliable%20home%20brand%20feel&width=60&height=60&seq=applianceavatar&orientation=squarish'
+  },
+  {
+    id: 'appliance_04',
+    name: '松下变频空调 1.5匹 冷暖两用 节能',
+    price: 3299,
+    originalPrice: 3999,
+    image: '/api/static/images/appliance04.jpg',
+    category: '家电',
+    sales: 4321,
+    rating: 4.7,
+    shopId: 'shop_appliance',
+    shopName: '家电优选旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Home%20appliance%20store%20logo%20icon%2C%20modern%20blue%20and%20silver%20circular%20design%2C%20minimalist%20tech%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20reliable%20home%20brand%20feel&width=60&height=60&seq=applianceavatar&orientation=squarish'
+  },
+  {
+    id: 'appliance_05',
+    name: '美的电热水壶 1.7L 快速沸腾 304不锈钢',
+    price: 199,
+    originalPrice: 299,
+    image: '/api/static/images/appliance05.jpg',
+    category: '家电',
+    sales: 15678,
+    rating: 4.7,
+    shopId: 'shop_appliance',
+    shopName: '家电优选旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Home%20appliance%20store%20logo%20icon%2C%20modern%20blue%20and%20silver%20circular%20design%2C%20minimalist%20tech%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20reliable%20home%20brand%20feel&width=60&height=60&seq=applianceavatar&orientation=squarish'
+  },
+
+  // ─── 图书品类 ────────────────────────────────────────────────────
+  {
+    id: 'book_01',
+    name: '《人类简史》尤瓦尔·赫拉利 精装典藏版',
+    price: 68,
+    originalPrice: 98,
+    image: '/api/static/images/book01.jpg',
+    category: '图书',
+    sales: 34567,
+    rating: 4.9,
+    shopId: 'shop_book',
+    shopName: '书香世界旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Bookstore%20logo%20icon%2C%20elegant%20dark%20blue%20and%20gold%20circular%20design%20with%20open%20book%20symbol%2C%20minimalist%20literary%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20intellectual%20brand%20feel&width=60&height=60&seq=bookavatar&orientation=squarish'
+  },
+  {
+    id: 'book_02',
+    name: '《原则》瑞·达利欧 商业管理必读',
+    price: 79,
+    originalPrice: 108,
+    image: '/api/static/images/book02.jpg',
+    category: '图书',
+    sales: 18923,
+    rating: 4.8,
+    shopId: 'shop_book',
+    shopName: '书香世界旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Bookstore%20logo%20icon%2C%20elegant%20dark%20blue%20and%20gold%20circular%20design%20with%20open%20book%20symbol%2C%20minimalist%20literary%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20intellectual%20brand%20feel&width=60&height=60&seq=bookavatar&orientation=squarish'
+  },
+  {
+    id: 'book_03',
+    name: '《深度工作》卡尔·纽波特 专注力提升',
+    price: 52,
+    originalPrice: 72,
+    image: '/api/static/images/book03.jpg',
+    category: '图书',
+    sales: 12345,
+    rating: 4.8,
+    shopId: 'shop_book',
+    shopName: '书香世界旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Bookstore%20logo%20icon%2C%20elegant%20dark%20blue%20and%20gold%20circular%20design%20with%20open%20book%20symbol%2C%20minimalist%20literary%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20intellectual%20brand%20feel&width=60&height=60&seq=bookavatar&orientation=squarish'
+  },
+  {
+    id: 'book_04',
+    name: '《鬼灭之刃》全套漫画 1-23册 完结版',
+    price: 368,
+    originalPrice: 460,
+    image: '/api/static/images/book04.jpg',
+    category: '图书',
+    sales: 9876,
+    rating: 4.9,
+    shopId: 'shop_book',
+    shopName: '书香世界旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Bookstore%20logo%20icon%2C%20elegant%20dark%20blue%20and%20gold%20circular%20design%20with%20open%20book%20symbol%2C%20minimalist%20literary%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20intellectual%20brand%20feel&width=60&height=60&seq=bookavatar&orientation=squarish'
+  },
+  {
+    id: 'book_05',
+    name: '《Python编程：从入门到实践》第3版',
+    price: 89,
+    originalPrice: 119,
+    image: '/api/static/images/book05.jpg',
+    category: '图书',
+    sales: 21345,
+    rating: 4.8,
+    shopId: 'shop_book',
+    shopName: '书香世界旗舰店',
+    shopAvatar: 'https://readdy.ai/api/search-image?query=Bookstore%20logo%20icon%2C%20elegant%20dark%20blue%20and%20gold%20circular%20design%20with%20open%20book%20symbol%2C%20minimalist%20literary%20brand%20identity%2C%20professional%20logo%2C%20centered%20composition%2C%20intellectual%20brand%20feel&width=60&height=60&seq=bookavatar&orientation=squarish'
+  },
+
+  // ─── 箱包品类补充 ────────────────────────────────────────────────
+  {
+    id: 'bag_01',
+    name: 'Coach 蔻驰 托特包 牛皮 大容量 棕色',
+    price: 1980,
+    originalPrice: 2580,
+    image: '/api/static/images/bag01.jpg',
+    category: '箱包',
+    sales: 3456,
+    rating: 4.7,
+    shopId: 'shop_bag',
+    shopName: '潮流箱包旗舰店',
+    shopAvatar: '/api/static/images/bagavatar.jpg'
+  },
+  {
+    id: 'bag_02',
+    name: '新秀丽 拉杆箱 20寸 铝框 万向轮',
+    price: 1299,
+    originalPrice: 1799,
+    image: '/api/static/images/bag02.jpg',
+    category: '箱包',
+    sales: 5678,
+    rating: 4.8,
+    shopId: 'shop_bag',
+    shopName: '潮流箱包旗舰店',
+    shopAvatar: '/api/static/images/bagavatar.jpg'
+  },
+  {
+    id: 'bag_03',
+    name: '真皮钱包 男款 多卡位 超薄长款',
+    price: 298,
+    originalPrice: 398,
+    image: '/api/static/images/bag03.jpg',
+    category: '箱包',
+    sales: 7890,
+    rating: 4.7,
+    shopId: 'shop_bag',
+    shopName: '潮流箱包旗舰店',
+    shopAvatar: '/api/static/images/bagavatar.jpg'
+  },
+  {
+    id: 'bag_04',
+    name: '帆布托特包 简约文艺 A4可放 单肩',
+    price: 89,
+    originalPrice: 139,
+    image: '/api/static/images/bag04.jpg',
+    category: '箱包',
+    sales: 12345,
+    rating: 4.6,
+    shopId: 'shop_bag',
+    shopName: '潮流箱包旗舰店',
+    shopAvatar: '/api/static/images/bagavatar.jpg'
+  },
+
+  // ─── 生活品类补充 ────────────────────────────────────────────────
+  {
+    id: 'life_01',
+    name: 'MUJI无印良品 香薰蜡烛 薰衣草 200g',
+    price: 128,
+    originalPrice: 168,
+    image: '/api/static/images/life01.jpg',
+    category: '生活',
+    sales: 8765,
+    rating: 4.8,
+    shopId: 'shop_life',
+    shopName: '品质生活馆',
+    shopAvatar: '/api/static/images/lifeavatar.jpg'
+  },
+  {
+    id: 'life_02',
+    name: '日本进口收纳盒套装 6件组 透明抽屉',
+    price: 168,
+    originalPrice: 238,
+    image: '/api/static/images/life02.jpg',
+    category: '生活',
+    sales: 11234,
+    rating: 4.7,
+    shopId: 'shop_life',
+    shopName: '品质生活馆',
+    shopAvatar: '/api/static/images/lifeavatar.jpg'
+  },
+  {
+    id: 'life_03',
+    name: '铸铁珐琅锅 24cm 炖煮两用 法式风格',
+    price: 598,
+    originalPrice: 798,
+    image: '/api/static/images/life03.jpg',
+    category: '生活',
+    sales: 4567,
+    rating: 4.9,
+    shopId: 'shop_life',
+    shopName: '品质生活馆',
+    shopAvatar: '/api/static/images/lifeavatar.jpg'
+  },
+  {
+    id: 'life_04',
+    name: '竹制砧板 抗菌防霉 大号 厨房必备',
+    price: 98,
+    originalPrice: 148,
+    image: '/api/static/images/life04.jpg',
+    category: '生活',
+    sales: 9876,
+    rating: 4.7,
+    shopId: 'shop_life',
+    shopName: '品质生活馆',
+    shopAvatar: '/api/static/images/lifeavatar.jpg'
+  },
+];
+
+export const mockCategories = [
+  { id: '1', name: '数码', icon: 'ri-smartphone-line', count: 312 },
+  { id: '2', name: '运动', icon: 'ri-basketball-line', count: 286 },
+  { id: '3', name: '箱包', icon: 'ri-briefcase-line', count: 156 },
+  { id: '4', name: '生活', icon: 'ri-home-heart-line', count: 198 },
+  { id: '5', name: '美妆', icon: 'ri-palette-line', count: 234 },
+  { id: '6', name: '食品', icon: 'ri-cake-3-line', count: 178 },
+  { id: '7', name: '家电', icon: 'ri-tv-line', count: 267 },
+  { id: '8', name: '图书', icon: 'ri-book-line', count: 345 }
+];
+
+export const mockBanners = [
+  {
+    id: '1',
+    image: '/api/static/images/banner1.jpg',
+    title: '智能生活新体验'
+  },
+  {
+    id: '2',
+    image: '/api/static/images/banner2.jpg',
+    title: '运动健康每一天'
+  },
+  {
+    id: '3',
+    image: '/api/static/images/banner3.jpg',
+    title: '品质生活精选'
+  }
+];

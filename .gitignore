@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+.env.local
+
+# 本地下载的静态资源（由 scripts/oss-migrate 脚本生成，不提交到 git）
+# Docker 构建时会自动包含，但源码库不需要保存这 119MB 的图片
+public/static/

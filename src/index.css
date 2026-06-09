@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    touch-action: manipulation;
+    overflow: hidden;
+    height: 100%;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    overflow-y: auto;
+    height: 100%;
+    -webkit-overflow-scrolling: touch;
+    /* 隐藏滚动条但保留滚动功能 */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+  
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+  
+  button {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  /* Tab 切换动画 */
+  @keyframes slide-in-from-right {
+    from {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-in-from-left {
+    from {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-out-to-left {
+    from {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateX(-30%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes slide-out-to-right {
+    from {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateX(30%);
+      opacity: 0;
+    }
+  }
+
+  .animate-slide-in-from-right {
+    animation: slide-in-from-right 350ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-slide-in-from-left {
+    animation: slide-in-from-left 350ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-slide-out-to-left {
+    animation: slide-out-to-left 350ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-slide-out-to-right {
+    animation: slide-out-to-right 350ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  /* 二级页面转场动画 */
+  @keyframes slideInFromRight {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideOutToRight {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(100%);
+    }
+  }
+
+  .page-transition-container {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* 隐藏滚动条 */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── Dark Mode Global Overrides ─────────────────────────────────────────── */
+/*
+  Tailwind's darkMode:'class' requires adding dark: prefix to every class.
+  Instead, we batch-override the hardcoded colour values used throughout the
+  app via CSS [class~="..."] attribute selectors — no component changes needed.
+*/
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  background-color: #0F0F11;
+}
+
+/* ── Backgrounds ── */
+html.dark [class~="bg-white"]          { background-color: #1C1C1E !important; }
+html.dark [class~="bg-[#F7F8FA]"]      { background-color: #0F0F11 !important; }
+html.dark [class~="bg-[#F5F5F5]"]      { background-color: #2A2A2C !important; }
+html.dark [class~="bg-[#FFF4E6]"]      { background-color: #2D1F0E !important; }
+html.dark [class~="bg-[#FFF1F0]"]      { background-color: #2D1010 !important; }
+html.dark [class~="bg-[#E8FAF2]"]      { background-color: #0D2B1E !important; }
+html.dark [class~="bg-[#FFF3E8]"]      { background-color: #2D1F0E !important; }
+html.dark [class~="bg-[#F3EEFF]"]      { background-color: #1E1530 !important; }
+html.dark [class~="bg-[#F5F5F5]/50"]   { background-color: rgba(42,42,44,0.5) !important; }
+html.dark [class~="min-h-screen"]      { background-color: #0F0F11; }
+
+/* ── Text ── */
+html.dark [class~="text-[#1A1A1A]"]    { color: #E8E8EA !important; }
+html.dark [class~="text-[#333]"]       { color: #D0D0D2 !important; }
+html.dark [class~="text-[#444]"]       { color: #C0C0C2 !important; }
+html.dark [class~="text-[#555]"]       { color: #B0B0B2 !important; }
+html.dark [class~="text-[#666]"]       { color: #A0A0A2 !important; }
+html.dark [class~="text-[#888]"]       { color: #808082 !important; }
+html.dark [class~="text-[#999]"]       { color: #6E6E70 !important; }
+html.dark [class~="text-[#BBB]"]       { color: #505052 !important; }
+html.dark [class~="text-[#BFBFBF]"]    { color: #505052 !important; }
+html.dark [class~="text-[#C8C8C8]"]    { color: #505052 !important; }
+html.dark [class~="text-[#D9D9D9]"]    { color: #404042 !important; }
+
+/* ── Borders & Dividers ── */
+html.dark [class~="border-[#F5F5F5]"]  { border-color: #2A2A2C !important; }
+html.dark [class~="border-[#E8E8E8]"]  { border-color: #333336 !important; }
+html.dark [class~="border-[#FFD9B3]"]  { border-color: #5A3010 !important; }
+html.dark [class~="divide-[#F7F8FA]"]  { border-color: #2A2A2C !important; }
+
+/* ── Inputs / Form ── */
+html.dark input,
+html.dark textarea {
+  background-color: #2A2A2C;
+  color: #E8E8EA;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #6E6E70;
+}
+
+/* ── Buttons (grey) ── */
+html.dark [class~="bg-[#EBEBEB]"]      { background-color: #3A3A3C !important; }
+
+/* ── Navbar & chrome ── */
+html.dark .sub-page-navbar {
+  background-color: #1C1C1E !important;
+  box-shadow: 0 1px 0 0 #2A2A2C !important;
+}
+
+/* ── Active/hover states ── */
+html.dark [class~="active:bg-[#F7F8FA]"]:active  { background-color: #2A2A2C !important; }
+html.dark [class~="active:bg-[#EBEBEB]"]:active   { background-color: #3A3A3C !important; }
+
+/* ── Wang editor content in dark ── */
+html.dark .wang-content     { color: #C8C8CA; }
+html.dark .wang-content h1,
+html.dark .wang-content h2,
+html.dark .wang-content h3,
+html.dark .wang-content h4,
+html.dark .wang-content strong { color: #E8E8EA; }
+html.dark .wang-content code,
+html.dark .wang-content pre   { background: #2A2A2C; color: #C8C8CA; }
+html.dark .wang-content th    { background: #2A2A2C; }
+html.dark .wang-content td,
+html.dark .wang-content th    { border-color: #3A3A3C; }
+
+/* ── WangEditor 富文本内容渲染样式 ────────────────────────────────────────── */
+.wang-content {
+  color: #444;
+  font-size: 14px;
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+.wang-content p {
+  margin: 0 0 12px;
+  min-height: 1em;
+}
+
+.wang-content p:last-child {
+  margin-bottom: 0;
+}
+
+.wang-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 4px auto;
+}
+
+.wang-content h1,
+.wang-content h2,
+.wang-content h3,
+.wang-content h4 {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 16px 0 8px;
+  line-height: 1.4;
+}
+
+.wang-content h1 { font-size: 18px; }
+.wang-content h2 { font-size: 16px; }
+.wang-content h3 { font-size: 15px; }
+.wang-content h4 { font-size: 14px; }
+
+.wang-content strong { font-weight: 600; color: #1a1a1a; }
+.wang-content em    { font-style: italic; }
+.wang-content u     { text-decoration: underline; }
+.wang-content s     { text-decoration: line-through; color: #999; }
+
+.wang-content ul,
+.wang-content ol {
+  padding-left: 20px;
+  margin: 0 0 12px;
+}
+
+.wang-content ul { list-style: disc; }
+.wang-content ol { list-style: decimal; }
+
+.wang-content li {
+  margin-bottom: 4px;
+}
+
+.wang-content blockquote {
+  border-left: 3px solid #165DFF;
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  background: #f0f4ff;
+  border-radius: 0 6px 6px 0;
+  color: #555;
+}
+
+.wang-content a {
+  color: #165DFF;
+  text-decoration: none;
+}
+
+.wang-content code {
+  background: #f5f5f5;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.wang-content pre {
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  margin: 0 0 12px;
+  font-size: 12px;
+}
+
+.wang-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+.wang-content th,
+.wang-content td {
+  border: 1px solid #e0e0e0;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.wang-content th {
+  background: #f8f8f8;
+  font-weight: 600;
+}
